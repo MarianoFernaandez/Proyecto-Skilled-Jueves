@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .imagen1 {
+                height: 600px;
+                background-color: #222222;
+                background-image: url(https://images.unsplash.com/photo-1790552716169-46cecd4b5ce8?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+            }
+            .imagen2 {
+                height: 400px;
+                background: #222222
+                    url(https://plus.unsplash.com/premium_photo-1789059705654-228cd31f4dd7?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
+                    no-repeat fixed center / cover;
+            }
+            .contenido {
+                padding: 70px 20px;
+                max-width: 800px;
+                margin: 0 auto;
+                color: #333333;
+            }
+        </style>
+    </head>
+    <body>
+        <!--BLOQUE 1 DEMOSTRACION LARGA-->
+        <div class="imagen1">
+            <h1>Demostracion de arquitecturas</h1>
+            <p>Fondo configurado con propiedades individuales</p>
+        </div>
+
+        <div class="contenido">
+            <h2>Efecto de fondo fijo (Fixed)</h2>
+            <p>
+                Al deslizar la pagina hacia abajo, se observa esta caja pasa por
+                encima de la imagen
+            </p>
+        </div>
+
+        <!--BLOQUE 2 FORMA ABREVIADA-->
+        <div class="imagen2">
+            <h2>Segunda arquitectura</h2>
+            <p>Mismo resultado pero en una sola linea</p>
+        </div>
+
+        <!--CIERRE DE LA PAGINA-->
+        <div class="contenido">
+            <p>Cierre de la pagina</p>
+        </div>
+    </body>
+</html>

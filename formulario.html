@@ -1,0 +1,106 @@
+  <!DOCTYPE html>
+  <html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PcCositas - Formulario</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="formulario.css">
+  </head>
+  <body>
+    <!-- TU HEADER ORIGINAL -->
+    <header>
+      <a href="inicio.html">PcCositas</a>
+      <nav>
+        <a href="inicio.html">Inicio</a>
+        <a href="formulario.html">Formulario</a>
+        <a href="Compra.html" ><img class="imagenEnlace" src="assets/iconos/cesta-de-la-compra.png" alt="cesta-de-la-compra" ></a>
+      </nav>
+    </header>
+
+
+    <main>
+    <section class="formulario">
+        <h1>Inicio de sesión y registro</h1>
+
+        <form action="#" method="POST">
+        <label for="email">Correo electrónico:</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="federico@gmail.com"
+            required>
+
+        <label for="contrasena">Contraseña:</label>
+        <input
+            type="password"
+            id="contrasena"
+            name="contrasena"
+            placeholder="Mínimo 8 caracteres"
+            minlength="8"
+            required
+        >
+
+        <label for="anio">Año de nacimiento:</label>
+        <input
+            type="number"
+            id="anio"
+            name="anio"
+            placeholder="Ej. 2005"
+            min="1920"
+            max="2026"
+            required
+        >
+
+        <label for="mes">Mes de nacimiento:</label>
+        <select id="mes" name="mes" required>
+            <option value="">Selecciona un mes</option>
+            <option value="01">Enero</option>
+            <option value="02">Febrero</option>
+            <option value="03">Marzo</option>
+            <option value="04">Abril</option>
+            <option value="05">Mayo</option>
+            <option value="06">Junio</option>
+            <option value="07">Julio</option>
+            <option value="08">Agosto</option>
+            <option value="09">Septiembre</option>
+            <option value="10">Octubre</option>
+            <option value="11">Noviembre</option>
+            <option value="12">Diciembre</option>
+        </select>
+
+        <label for="dia">Día de nacimiento:</label>
+        <input
+            type="number"
+            id="dia"
+            name="dia"
+            placeholder="Ej. 19"
+            min="1"
+            max="31"
+            required
+        >
+
+        <input type="submit" value="Enviar">
+        </form>
+    </section>
+
+    </main>
+
+    
+    <footer class="piePAG">
+            <div class="social">
+                <nav>
+                    <ul>
+                        <li><a href="https://www.youtube.com/" target="_blank">youtube</a></li>
+                        <li><a href="https://www.pccomponentes.com/"target="_blank">Inspiracion</a></li>
+                        <li><a href="https://www.reddit.com/" target="_blank">reddit</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="legal">
+                <h2>Este trabajo pertenece a Axel y Juan.</h2>
+            </div>
+        </footer>
+</body>
+</html>

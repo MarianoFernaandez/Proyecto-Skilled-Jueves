@@ -1,0 +1,107 @@
+/* Colores del proyecto:
+   fondo: #EBE2CC
+   recuadros: #DED6C1
+   texto: black
+   bordes: #B7B09E
+   header: #CFC6B1
+*/
+
+
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  padding: 20px;
+  background-color: #EBE2CC;
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.formulario {
+  width: 380px;
+  margin: 20px auto;
+  padding: 24px;
+  background-color: #DED6C1;
+  border: 2px solid #B7B09E;
+  border-radius: 10px;
+  text-align: center;
+}
+
+
+.formulario h1,
+.formulario h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #B7B09E;
+  color: black;
+  font-size: 1.4rem;
+}
+
+
+.formulario label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  text-align: left;
+  font-weight: bold;
+  color: black;
+}
+
+
+.formulario input,
+.formulario select {
+  width: 100%;
+  padding: 10px 12px;
+  background-color: #EBE2CC;
+  color: black;
+  border: 1px solid #B7B09E;
+  border-radius: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+}
+
+
+.formulario input[type="submit"],
+.formulario button[type="submit"] {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #CFC6B1;
+  color: black;
+  border: 2px solid #B7B09E;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+
+}
+
+
+.enlaces-extra {
+  width: 380px;
+  margin: 16px auto 24px auto;
+  padding: 14px;
+  background-color: #DED6C1;
+  border: 2px solid #B7B09E;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.enlaces-extra a {
+  display: inline-block;
+  margin: 4px 6px;
+  padding: 8px 12px;
+  background-color: #CFC6B1;
+  color: black;
+  border: 1px solid #B7B09E;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+}

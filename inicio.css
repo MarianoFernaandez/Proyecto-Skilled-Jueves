@@ -1,0 +1,59 @@
+
+header {
+    width: 100%;
+    background-color: #1e293b;
+    padding: 15px 30px;
+    position: fixed; 
+    top: 0;          
+    left: 0;         
+    z-index: 1000;   
+}
+
+
+header h1 {
+    color: #ffffff;
+    margin: 0;
+    font-size: 1.8rem;
+    float: left;
+    line-height: 40px;
+}
+
+
+header nav {
+    float: right;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+header nav li {
+    display: inline;
+}
+
+/* Estilo de los botones */
+header nav a {
+    display: inline-block;
+    background-color: #DED6C1;
+    color: black;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+header nav a:hover {
+    background-color: #c9c0ab;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    padding-top: 90px; 
+}

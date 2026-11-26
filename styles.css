@@ -1,0 +1,179 @@
+/* Colores de referencia */
+/* 
+fondo #EBE2CC 
+recuadros #DED6C1 
+texto black 
+bordes #B7B9E 
+header #CFC6B1 
+*/
+body{
+    background-color: #EBE2CC;
+}
+
+header {
+    width: 100%;
+    background-color: #CFC6B1;
+    padding: 20px;
+    overflow: hidden; 
+}
+
+
+header h1 {
+    float: left;
+    margin: 0;
+    line-height: 40px;
+}
+
+
+header nav {
+    float: right;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+nav li {
+    display: inline;
+}
+
+nav a {
+    display: inline-block;
+    background-color: #DED6C1;
+    color: black;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-left: 10px; 
+}
+
+nav a:hover {
+    background-color: #c9c0ab;
+}
+
+footer{
+
+    width: 100%;
+    background-color: #CFC6B1;
+    padding: 20px;
+}
+
+header nav {
+    margin-right: 150px;
+}
+
+.productos-container {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.tarjeta-producto {
+    background-color: #ffffff;
+    border: 1px solid #DED6C1;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-producto h3 {
+    margin-top: 0;
+    color: #1e293b;
+}
+
+.precio {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2b5329;
+}
+
+.productos-container {
+    padding: 30px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.tarjeta-producto {
+    background-color: #ffffff;
+    border: 1px solid #DED6C1;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.tarjeta-producto img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-right: 20px;
+    border-radius: 5px;
+}
+
+.info-producto h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #1e293b;
+}
+
+.info-producto p {
+    margin: 5px 0;
+    color: #4b5563;
+}
+
+.precio {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #2b5329;
+}
+.imagenEnlace{
+    width: 20px;
+    height: 20px;
+}
+
+.ImagenParallax{
+    background-color: #EBE2CC;
+    background-image: url(https://cdn.manomano.com/media/edison/5/e/d/4/5ed4e26493e2.jpg?w=832&format=webp&quality=80);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 500px;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+h2{
+    border: black solid;
+    height: 30px;
+    width: 400px;
+    background-color: white;
+    text-align: center;
+    color: black;
+}
+
+.imagenLista{
+    text-align: center;
+    background-color: #CFC6B1 ;
+    margin: 2px auto;
+    align-items: center;
+    border-radius: 12px;
+    border: black solid;
+    padding: 8px;
+
+}
+
+.GrupoEnlaces{
+    margin: 10px 30px;
+    align-items: center;
+    padding: auto;
+    display: inline;
+}
+
+.categorias{
+    text-align: center;
+    margin: 30px 0 0 0;
+}
